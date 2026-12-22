@@ -81,7 +81,7 @@ async function api(req, env, url) {
   if (path === 'logout' && m === 'POST') return json({ ok: 1 }, 200, { 'set-cookie': 'shop=; Path=/; HttpOnly; Max-Age=0' });
 
   if (path === 'orders' && m === 'POST') {
-    if (!await allowed(req, env, 'order', 8)) return json({ error: 'wait' }, 429);
+    if (!await allowed(req, env, 'order', 20)) return json({ error: 'wait' }, 429);
     const b = await req.json(), [p] = okId(b.product) ? await readProducts(env, false, b.product) : [];
     const o = { product: b.product, title: p?.title, price: p?.price, size: text(b.size, 20), name: text(b.name, 80), phone: text(b.phone, 30), note: text(b.note, 500) };
     if (!p || !o.name || o.phone.replace(/\D/g, '').length < 7) return json({ error: 'invalid' }, 400);
