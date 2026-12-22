@@ -1,0 +1,310 @@
+[
+ {
+  "title": "Rochie turcoaz cu dantelă",
+  "price": 95,
+  "category": "dress",
+  "condition": "asnew",
+  "about": "Mâneci trei sferturi și talie marcată cu dantelă neagră.",
+  "sizes": [
+   {
+    "s": "M",
+    "q": 1
+   },
+   {
+    "s": "L",
+    "q": 1
+   }
+  ],
+  "photos": [
+   {
+    "src": "samples/rochie-dantela.jpg",
+    "thumb": "samples/rochie-dantela-mic.jpg"
+   }
+  ],
+  "hidden": false,
+  "demo": true
+ },
+ {
+  "title": "Palton subțire deschis la culoare",
+  "price": 160,
+  "category": "jacket",
+  "condition": "asnew",
+  "about": "Croială dreaptă, buzunare discrete, potrivit pentru primăvară.",
+  "sizes": [
+   {
+    "s": "S",
+    "q": 0
+   },
+   {
+    "s": "M",
+    "q": 1
+   }
+  ],
+  "photos": [
+   {
+    "src": "samples/palton-alb.jpg",
+    "thumb": "samples/palton-alb-mic.jpg"
+   }
+  ],
+  "hidden": false,
+  "demo": true
+ },
+ {
+  "title": "Fustă lungă roșu-coral",
+  "price": 70,
+  "category": "skirt",
+  "condition": "new",
+  "about": "Material vaporos, cu căptușeală scurtă.",
+  "sizes": [
+   {
+    "s": "S",
+    "q": 2
+   },
+   {
+    "s": "M",
+    "q": 3
+   },
+   {
+    "s": "L",
+    "q": 1
+   }
+  ],
+  "photos": [
+   {
+    "src": "samples/fusta-rosie.jpg",
+    "thumb": "samples/fusta-rosie-mic.jpg"
+   }
+  ],
+  "hidden": false,
+  "demo": true
+ },
+ {
+  "title": "Blugi cu perle aplicate",
+  "price": 110,
+  "category": "pants",
+  "condition": "new",
+  "about": "Talie elastică, croială îngustă.",
+  "sizes": [
+   {
+    "s": "36",
+    "q": 1
+   },
+   {
+    "s": "38",
+    "q": 2
+   },
+   {
+    "s": "40",
+    "q": 2
+   }
+  ],
+  "photos": [
+   {
+    "src": "samples/jeansi-perle.jpg",
+    "thumb": "samples/jeansi-perle-mic.jpg"
+   }
+  ],
+  "hidden": false,
+  "demo": true
+ },
+ {
+  "title": "Bluză în dungi cu volan",
+  "price": 55,
+  "category": "top",
+  "condition": "good",
+  "about": "Dungi negre și crem, volan la guler.",
+  "sizes": [
+   {
+    "s": "S",
+    "q": 1
+   },
+   {
+    "s": "M",
+    "q": 2
+   }
+  ],
+  "photos": [
+   {
+    "src": "samples/bluza-dungi.jpg",
+    "thumb": "samples/bluza-dungi-mic.jpg"
+   }
+  ],
+  "hidden": false,
+  "demo": true
+ },
+ {
+  "title": "Jachetă maro cu guler de blană",
+  "price": 140,
+  "category": "jacket",
+  "condition": "good",
+  "about": "Groasă, cu nasturi și două buzunare.",
+  "sizes": [
+   {
+    "s": "L",
+    "q": 1
+   }
+  ],
+  "photos": [
+   {
+    "src": "samples/jacheta-maro.jpg",
+    "thumb": "samples/jacheta-maro-mic.jpg"
+   }
+  ],
+  "hidden": false,
+  "demo": true
+ },
+ {
+  "title": "Pantofi crem cu toc mic",
+  "price": 85,
+  "category": "shoes",
+  "condition": "asnew",
+  "about": "Perforații decorative în față, toc comod.",
+  "sizes": [
+   {
+    "s": "37",
+    "q": 1
+   },
+   {
+    "s": "38",
+    "q": 1
+   }
+  ],
+  "photos": [
+   {
+    "src": "samples/pantofi-crem.jpg",
+    "thumb": "samples/pantofi-crem-mic.jpg"
+   }
+  ],
+  "hidden": false,
+  "demo": true
+ },
+ {
+  "title": "Pulover bleumarin cu model",
+  "price": 65,
+  "category": "knit",
+  "condition": "asnew",
+  "about": "Moale, cu mâneci largi strânse la manșetă.",
+  "sizes": [
+   {
+    "s": "XS",
+    "q": 1
+   },
+   {
+    "s": "S",
+    "q": 1
+   },
+   {
+    "s": "M",
+    "q": 1
+   }
+  ],
+  "photos": [
+   {
+    "src": "samples/pulover-model.jpg",
+    "thumb": "samples/pulover-model-mic.jpg"
+   }
+  ],
+  "hidden": false,
+  "demo": true
+ },
+ {
+  "title": "Cămașă albă simplă",
+  "price": 60,
+  "category": "shirt",
+  "condition": "new",
+  "about": "Merge la birou sau peste un tricou.",
+  "sizes": [
+   {
+    "s": "M",
+    "q": 2
+   },
+   {
+    "s": "L",
+    "q": 2
+   },
+   {
+    "s": "XL",
+    "q": 1
+   }
+  ],
+  "photos": [
+   {
+    "src": "samples/camasa-alba.jpg",
+    "thumb": "samples/camasa-alba-mic.jpg"
+   }
+  ],
+  "hidden": false,
+  "demo": true
+ },
+ {
+  "title": "Fustă bleumarin cu pliuri",
+  "price": 50,
+  "category": "skirt",
+  "condition": "asnew",
+  "about": "Talie înaltă, lungime până la genunchi.",
+  "sizes": [
+   {
+    "s": "S",
+    "q": 0
+   },
+   {
+    "s": "M",
+    "q": 0
+   }
+  ],
+  "photos": [
+   {
+    "src": "samples/fusta-bleumarin.jpg",
+    "thumb": "samples/fusta-bleumarin-mic.jpg"
+   }
+  ],
+  "hidden": false,
+  "demo": true
+ },
+ {
+  "title": "Tricou polo mov",
+  "price": 45,
+  "category": "top",
+  "condition": "good",
+  "about": "Guler tunică cu margine albă.",
+  "sizes": [
+   {
+    "s": "M",
+    "q": 1
+   },
+   {
+    "s": "L",
+    "q": 1
+   }
+  ],
+  "photos": [
+   {
+    "src": "samples/tricou-polo.jpg",
+    "thumb": "samples/tricou-polo-mic.jpg"
+   }
+  ],
+  "hidden": false,
+  "demo": true
+ },
+ {
+  "title": "Fustă cloș cu flori",
+  "price": 60,
+  "category": "skirt",
+  "condition": "good",
+  "about": "Bordură vișinie pe tiv.",
+  "sizes": [
+   {
+    "s": "S",
+    "q": 1
+   }
+  ],
+  "photos": [
+   {
+    "src": "samples/fusta-flori.jpg",
+    "thumb": "samples/fusta-flori-mic.jpg"
+   }
+  ],
+  "hidden": false,
+  "demo": true
+ }
+]
