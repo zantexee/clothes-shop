@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "clothes-shop",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" },
+  // Created automatically by the first `npm run deploy`.
+  "d1_databases": [{ "binding": "DB", "database_name": "clothes-shop" }],
+  "kv_namespaces": [{ "binding": "PHOTOS" }]
+}
