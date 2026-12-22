@@ -41,6 +41,8 @@ const bySize = (a, b) => { const [x, y] = [a, b].map(s => ORDER.includes(s) ? OR
 const plain = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase(); // so "fusta" finds "Fustă"
 const whatsapp = text => `https://wa.me/${digits(state.settings.whatsapp)}?text=${encodeURIComponent(text)}`;
 
+const look = document.documentElement.dataset.look; // '1' or '2' while an alternative look is being tried
+
 // ---- shop ----
 const onSale = () => state.products.filter(p => !p.hidden);
 const soldLast = (a, b) => !total(a) - !total(b);
@@ -56,6 +58,11 @@ function card(p) {
 
 const emptyShop = () => [empty(t('emptyShop'), '', state.admin && link(t('add'), '#new', 'btn'))];
 
+// The part of the alternative looks where the two sellers speak for themselves.
+const personal = () => h('section', { class: 'note-home' }, h('div', { class: 'in' }, look === '1'
+  ? [h('p', {}, t('note1')), h('p', { class: 'sign' }, t('sign'))]
+  : [h('div', { class: 'frame' }, h('span', {}, t('photoSlot'))), h('div', { class: 'say' }, h('h2', {}, t('us')), h('p', {}, t('us2')))]));
+
 function homeView() {
   const items = onSale().sort(soldLast);
   if (!items.length) return emptyShop();
@@ -65,10 +72,11 @@ function homeView() {
   return [
     h('section', { class: 'hero' + (lead.length > 1 ? '' : ' one') },
       lead.map(p => h('a', { class: 'pic', href: '#p-' + p.id, 'aria-label': p.title }, h('img', { src: p.photos[0].src, alt: '', width: 1200, height: 1500 }))),
-      h('div', { class: 'say' }, h('h1', {}, t('newIn')), h('p', {}, state.settings.about || t('about0')), link(t('seeAll'), '#all', 'btn'))),
+      h('div', { class: 'say' }, h('h1', {}, look ? t('hello' + look) : t('newIn')), h('p', {}, state.settings.about || t('about0')), link(t('seeAll'), '#all', 'btn'))),
     cats.length > 1 && h('section', { class: 'in part' }, h('h2', {}, t('cats')),
       h('div', { class: 'row cats' }, cats.map(c => h('a', { href: '#cat-' + c }, h('img', { src: face(c).photos[0].thumb, alt: '', loading: 'lazy', width: 480, height: 600 }), pick(CATS[c]))))),
     h('section', { class: 'part' }, h('div', { class: 'in split' }, h('h2', {}, t('arrivals')), link(t('all'), '#all')), grid(items.length > 4 ? items.slice(1, 9) : items)),
+    look && personal(),
     h('section', { class: 'in part how-to' }, h('h2', {}, t('howOrder')), h('ol', {}, t('steps').map(([a, b]) => h('li', {}, h('b', {}, a), h('p', {}, b))))),
   ].filter(Boolean);
 }
@@ -383,6 +391,7 @@ function draw() {
   const at = page(), id = at.replace(/^(p|edit|cat)-/, ''), adminPage = /^(admin|orders|shop-info|new|edit-.*)$/.test(at);
   document.title = state.settings.name || t('shop');
   $('trial').hidden = !state.device; $('trial').textContent = t('trial');
+  if (look) $('trial').replaceChildren(t('looks'), ...[['1', '?stil=1'], ['2', '?stil=2'], [t('current'), '?']].map(([n, to]) => h('a', { href: to + (location.hash || '#shop'), 'aria-current': n === look ? 'page' : null }, n)));
   const focus = document.activeElement?.id, rows = [...document.querySelectorAll('.row')].map(r => r.scrollLeft), slide = $('big')?.scrollLeft;
   header(adminPage); footer(adminPage);
   const view = !state.ready ? [h('p', { class: 'wait' }, t('loading'))] : adminPage && !state.admin ? gate() : at === 'admin' ? itemsView() : at === 'orders' ? ordersView() : at === 'shop-info' ? settingsView() : at === 'new' ? editView() : at.startsWith('edit-') ? editView(id)
